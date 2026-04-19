@@ -11,7 +11,3 @@ CS undergrad at **Habib University, Karachi**. I build data-science and ML tools
 
 **Targeting**
 Supply chain / logistics **data analyst & data science** roles in Pakistan (mid-2027) → MSc Data Science in Germany.
-
-**Pinned projects below ↓**
-
-📫 Reach me on [LinkedIn](https://www.linkedin.com/in/your-handle) · ✉️ your.email@example.com
