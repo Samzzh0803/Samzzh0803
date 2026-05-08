@@ -10,4 +10,4 @@ CS undergrad at **Habib University, Karachi**. I build data-science and ML tools
 `Python` `pandas` `scikit-learn` `XGBoost` `LightGBM` `FAISS` `sentence-transformers` `Streamlit` `SQL` `Git`
 
 **Targeting**
-Supply chain / logistics **data analyst & data science** roles in Pakistan (mid-2027) → MSc Data Science in Germany.
+Supply chain / logistics **data analyst & data science** roles in Pakistan 
